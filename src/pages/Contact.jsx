@@ -4,7 +4,7 @@ import { Section, Eyebrow, TextLink } from "../components/ui";
 
 const Lead = styled.p`
   font-family: var(--serif);
-  font-size: 1.5rem;
+  font-size: 1.15rem;
   font-weight: 400;
   line-height: 1.4;
   margin-bottom: 1.5rem;
@@ -19,7 +19,7 @@ const Socials = styled.div`
   gap: 1.5rem;
   font-family: var(--sans);
   font-size: 0.85rem;
-  font-weight: 500;
+  font-weight: normal;
 `;
 
 const Contact = () => {
@@ -27,7 +27,7 @@ const Contact = () => {
     <Section id="contact">
       <Eyebrow>Contact</Eyebrow>
       <Lead>
-        Building something on-chain, or want to talk shop? Reach me at{" "}
+        Building something? Write to me at{" "}
         <TextLink href="mailto:aditya311001rj@gmail.com">
           aditya311001rj@gmail.com
         </TextLink>
@@ -39,21 +39,28 @@ const Contact = () => {
           target="_blank"
           rel="noopener noreferrer"
         >
-          GitHub ↗
+          GitHub
         </TextLink>
         <TextLink
           href="https://www.linkedin.com/in/aditya-chaplot-3a5b6b239/"
           target="_blank"
           rel="noopener noreferrer"
         >
-          LinkedIn ↗
+          LinkedIn
+        </TextLink>
+        <TextLink
+          href="https://www.instagram.com/adielliot37/"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Instagram
         </TextLink>
         <TextLink
           href="https://x.com/adimrelliot"
           target="_blank"
           rel="noopener noreferrer"
         >
-          X / Twitter ↗
+          X
         </TextLink>
       </Socials>
     </Section>

@@ -1,74 +1,42 @@
 import styled from "styled-components";
 
-// Shared editorial primitives. Pure monochrome, no motion.
+// Plain black-and-white primitives. No motion, no decoration.
 
 export const Section = styled.section`
-  padding: 3.25rem 0;
-  border-top: 1px solid var(--line);
-
-  &:first-of-type {
-    border-top: none;
-  }
+  padding: 2rem 0;
+  border-top: 1px solid #000;
+  &:first-of-type { border-top: none; }
 `;
 
-// Small uppercase sans label that sits above each section
-export const Eyebrow = styled.p`
-  font-family: var(--sans);
-  font-size: 0.72rem;
-  font-weight: 600;
-  letter-spacing: 0.16em;
-  text-transform: uppercase;
-  color: var(--muted);
-  margin-bottom: 1.5rem;
+export const Eyebrow = styled.h2`
+  font-size: 1.05rem;
+  font-weight: bold;
+  margin-bottom: 1rem;
 `;
 
 export const SectionTitle = styled.h2`
-  font-family: var(--serif);
-  font-size: 1.55rem;
-  font-weight: 500;
-  line-height: 1.25;
-  margin-bottom: 1.25rem;
+  font-size: 1.3rem;
+  font-weight: bold;
+  margin-bottom: 1rem;
 `;
 
 export const Prose = styled.div`
-  font-size: 1.06rem;
-  line-height: 1.7;
-  color: var(--ink);
-
-  p + p {
-    margin-top: 1rem;
-  }
+  font-size: 1rem;
+  line-height: 1.6;
+  p + p { margin-top: 0.9rem; }
 `;
 
-// Negative-colour highlight: inverted block used to emphasise specific words.
-export const Mark = styled.span`
-  background: var(--invert-bg);
-  color: var(--invert-fg);
-  padding: 0.02em 0.34em;
-  border-radius: 1px;
-  white-space: nowrap;
-  box-decoration-break: clone;
-  -webkit-box-decoration-break: clone;
+export const Mark = styled.strong`
+  font-weight: bold;
 `;
 
-// Monospace-free meta line (years, locations, tags) in small sans
 export const Meta = styled.span`
-  font-family: var(--sans);
-  font-size: 0.78rem;
-  font-weight: 500;
-  letter-spacing: 0.02em;
+  font-size: 0.9rem;
+  font-style: italic;
   color: var(--muted);
 `;
 
-// Underlined inline text link
 export const TextLink = styled.a`
-  color: var(--ink);
-  text-decoration: none;
-  border-bottom: 1px solid var(--ink);
-  padding-bottom: 1px;
-  transition: opacity 0.15s ease;
-
-  &:hover {
-    opacity: 0.55;
-  }
+  color: #000;
+  text-decoration: underline;
 `;

@@ -60,12 +60,8 @@ const Row = styled.div`
 `;
 
 const Cat = styled.div`
-  font-family: var(--sans);
-  font-size: 0.78rem;
-  font-weight: 600;
-  letter-spacing: 0.04em;
-  text-transform: uppercase;
-  color: var(--muted);
+  font-size: 1rem;
+  font-weight: bold;
   padding-top: 0.2rem;
 `;
 

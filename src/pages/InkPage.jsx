@@ -10,16 +10,7 @@ const Wrap = styled.main`
 `;
 
 const Back = styled(Link)`
-  font-family: var(--sans);
-  font-size: 0.8rem;
-  font-weight: 500;
-  color: var(--muted);
-  border-bottom: 1px solid var(--line);
-  padding-bottom: 1px;
-
-  &:hover {
-    color: var(--ink);
-  }
+  font-size: 0.95rem;
 `;
 
 const Figure = styled.figure`
@@ -47,9 +38,8 @@ const InkPage = () => (
     <Figure>
       <Img src="/tattoo.jpg" alt="Cicada 3301 tattoo" />
       <Caption>
-        This is Cicada 3301 — the puzzle that kept me up at night chasing
-        cryptography, steganography, and dead drops across the internet. I had
-        to ink it.
+        Cicada 3301. The puzzle that kept me up at night. Cryptography,
+        steganography, dead drops. Had to ink it.
       </Caption>
       <Meta style={{ display: "block", marginTop: "0.75rem" }}>
         3301

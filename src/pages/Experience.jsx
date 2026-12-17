@@ -7,14 +7,14 @@ const roles = [
     title: "Lead Blockchain Engineer",
     org: "NaXum — BlessUP",
     dates: "Feb 2026 — Sep 2026",
-    note: "Led the blockchain division building the BlessUP Network on Base — tokenomics, contracts, audit, deployment, and governance — before moving into the CTO role.",
+    note: "Led blockchain for BlessUP on Base. Tokenomics, contracts, audit, governance. Then CTO.",
   },
   {
     title: "Lead Blockchain & Backend Developer",
     org: "Mercle",
     link: "https://mercle.ai/",
     dates: "Jul 2025 — Dec 2025",
-    note: "Built GPU-accelerated encryption and Merkle-proof systems and shipped production-grade Solana token and program contracts. Led their deployment, resolving external audit findings for secure release, and built hardware for facial verification.",
+    note: "GPU-accelerated encryption, Merkle proofs, production Solana contracts. Led deployment and audit fixes. Built facial-verification hardware.",
   },
   {
     title: "Web3 + Backend Developer",

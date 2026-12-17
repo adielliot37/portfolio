@@ -7,14 +7,14 @@ const articles = [
     title:
       "SOL-Route: A Fully Encrypted, Pay-to-Unlock File Marketplace on Solana + Storacha MCP",
     description:
-      "A decentralised encrypted marketplace built to minimise trust between buyers, sellers, and servers — AES-256-GCM encryption, AWS KMS key wrapping, X25519 key exchange, and Solana memo-validated payments.",
+      "Encrypted file marketplace on Solana. Pay to unlock. No trust in the server.",
     url: "https://medium.com/@aditya311001rj/sol-route-a-fully-encrypted-pay-to-unlock-file-marketplace-built-on-solana-storacha-mcp-11c9cfc7f287",
     date: "Nov 2025",
   },
   {
     title: "Storacha VES: Verifiable Encrypted Storage Made Simple",
     description:
-      "A client + server system combining Signal-like end-to-end encryption, Git-style Merkle trees for tamper-proof integrity, and IPFS decentralised storage — files encrypted in-browser with AES-256-GCM.",
+      "End-to-end encrypted storage on IPFS, with Merkle-tree integrity checks.",
     url: "https://medium.com/@akashjana663/storacha-ves-verifiable-encrypted-storage-made-simple-7f165f792ae6",
     date: "2025",
   },
@@ -42,9 +42,6 @@ const Title = styled.h3`
   line-height: 1.35;
   margin-bottom: 0.4rem;
 
-  a:hover {
-    opacity: 0.55;
-  }
 `;
 
 const Desc = styled.p`
@@ -75,9 +72,9 @@ const Writing = () => (
           <Desc>{a.description}</Desc>
           <Footer>
             <Meta>{a.date}</Meta>
-            <span style={{ fontFamily: "var(--sans)", fontSize: "0.8rem", fontWeight: 500 }}>
+            <span style={{ fontFamily: "var(--sans)", fontSize: "0.8rem", fontWeight: "normal" }}>
               <TextLink href={a.url} target="_blank" rel="noopener noreferrer">
-                Read ↗
+                Read
               </TextLink>
             </span>
           </Footer>

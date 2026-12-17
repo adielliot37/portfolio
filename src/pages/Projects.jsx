@@ -21,7 +21,7 @@ const Item = styled.article`
 const Name = styled.h3`
   font-family: var(--serif);
   font-size: 1.18rem;
-  font-weight: 500;
+  font-weight: normal;
   margin-bottom: 0.3rem;
 `;
 
@@ -44,7 +44,7 @@ const Links = styled.div`
   gap: 1rem;
   font-family: var(--sans);
   font-size: 0.8rem;
-  font-weight: 500;
+  font-weight: normal;
 `;
 
 const Projects = () => (
@@ -60,12 +60,12 @@ const Projects = () => (
             <Links>
               {p.url && (
                 <TextLink href={p.url} target="_blank" rel="noopener noreferrer">
-                  Code ↗
+                  Code
                 </TextLink>
               )}
               {p.web && (
                 <TextLink href={p.web} target="_blank" rel="noopener noreferrer">
-                  Live ↗
+                  Live
                 </TextLink>
               )}
             </Links>

@@ -22,7 +22,7 @@ const Head = styled.div`
 const Title = styled.h3`
   font-family: var(--serif);
   font-size: 1.2rem;
-  font-weight: 500;
+  font-weight: bold;
 
   span {
     color: var(--muted);
@@ -44,13 +44,12 @@ const Bullets = styled.ul`
 
   li {
     font-size: 0.98rem;
-    color: var(--muted);
     padding-left: 1.1rem;
     position: relative;
   }
 
   li::before {
-    content: "—";
+    content: "-";
     position: absolute;
     left: 0;
     color: var(--ink);
@@ -70,31 +69,22 @@ const Now = () => {
             <Meta>Sep 2026 — Present</Meta>
           </Head>
           <Body>
-            I <Mark>lead technology at NaXum</Mark> — product, platform, and
-            AI — including BlessUP, a Web3 social ecosystem on Base. I joined
-            in Feb 2026 to lead the blockchain division, owning the token and
-            contract layer end to end, and I led{" "}
-            <Mark>company-wide adoption of AI-assisted development</Mark>.
+            I <Mark>lead technology at NaXum</Mark> — product, platform, AI,
+            and BlessUP. I joined in Feb 2026 to lead blockchain. Then I led
+            AI adoption across the company.
           </Body>
           <Bullets>
             <li>
-              Designed and shipped the ACT.X token economy — an upgradeable
-              ERC-20 with Merkle-anchored daily reward settlement and on-chain
-              commerce fees.
+              Shipped ACT.X — upgradeable ERC-20, daily Merkle-anchored rewards, on-chain fees.
             </li>
             <li>
-              Built the Genesis Founder NFT plus a presale and vesting suite,
-              governed by a multisig and 48-hour timelock.
+              Built the Genesis Founder NFT, presale, and vesting. Multisig + 48-hour timelock.
             </li>
             <li>
-              Own the contract roadmap through audit prep, deployment, and
-              multisig governance; authored the protocol whitepaper and
-              reward-model amendments.
+              Own contracts end to end: audit, deployment, governance, whitepaper.
             </li>
             <li>
-              Led the AI-adoption initiative — authored an internal playbook and
-              onboarded other teams (frontend, mobile, backend, QA) onto
-              AI-assisted workflows.
+              Wrote the AI playbook. Onboarded frontend, mobile, backend, and QA.
             </li>
           </Bullets>
         </Role>

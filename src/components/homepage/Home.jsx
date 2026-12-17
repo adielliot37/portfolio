@@ -20,80 +20,58 @@ const Nav = styled.nav`
   justify-content: space-between;
   align-items: center;
   gap: 1rem;
-  padding: 1.5rem 0;
+  padding: 1rem 0;
   flex-wrap: wrap;
+  border-bottom: 1px solid #000;
 
-  a {
-    font-family: var(--sans);
-    font-size: 0.8rem;
-    font-weight: 500;
-    color: var(--muted);
-    transition: color 0.15s ease;
-  }
-
-  a:hover {
-    color: var(--ink);
-  }
+  a { font-size: 0.95rem; }
 `;
 
 const NavName = styled.span`
-  font-family: var(--sans);
-  font-size: 0.82rem;
-  font-weight: 600;
-  letter-spacing: 0.02em;
-  color: var(--ink);
+  font-size: 1rem;
+  font-weight: bold;
 `;
 
 const NavLinks = styled.div`
   display: flex;
-  gap: 1.25rem;
+  gap: 1rem;
   flex-wrap: wrap;
 `;
 
 const Hero = styled.header`
-  padding: 3.5rem 0 1rem;
+  padding: 2.5rem 0 0.5rem;
 `;
 
 const Name = styled.h1`
   font-family: var(--serif);
-  font-size: clamp(2.6rem, 7vw, 3.6rem);
-  font-weight: 500;
-  line-height: 1.05;
-  letter-spacing: -0.01em;
-  margin-bottom: 1rem;
+  font-size: 2.2rem;
+  font-weight: bold;
+  line-height: 1.15;
+  margin-bottom: 0.4rem;
 `;
 
 const Role = styled.p`
   font-family: var(--serif);
-  font-size: 1.3rem;
-  font-weight: 400;
+  font-size: 1.15rem;
   font-style: italic;
-  color: var(--ink);
-  margin-bottom: 1.25rem;
+  margin-bottom: 1rem;
 `;
 
 const Intro = styled.p`
-  font-size: 1.1rem;
-  line-height: 1.7;
-  color: var(--muted);
+  font-size: 1rem;
+  line-height: 1.6;
   max-width: 34rem;
 `;
 
 const Footer = styled.footer`
-  padding-top: 3.25rem;
-  border-top: 1px solid var(--line);
+  padding-top: 1.5rem;
+  border-top: 1px solid #000;
   display: flex;
   justify-content: space-between;
   align-items: baseline;
   gap: 1rem;
   flex-wrap: wrap;
-  font-family: var(--sans);
-  font-size: 0.78rem;
-  color: var(--muted);
-
-  a:hover {
-    color: var(--ink);
-  }
+  font-size: 0.9rem;
 `;
 
 const Home = () => {
@@ -115,10 +93,8 @@ const Home = () => {
         <Name>Aditya Chaplot</Name>
         <Role>Chief Technology Officer, NaXum</Role>
         <Intro>
-          I build systems that live on-chain — smart contracts, backends, and
-          the infrastructure around them. Currently leading technology at
-          NaXum, and building Yieldo, a yield-distribution platform, on the
-          side.
+          I lead technology at NaXum. Before this, I built smart contracts
+          and backends in Web3. On the side, I build Yieldo.
         </Intro>
       </Hero>
 

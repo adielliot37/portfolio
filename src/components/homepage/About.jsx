@@ -1,5 +1,5 @@
 import React from "react";
-import { Section, Eyebrow, Prose, Mark } from "../ui";
+import { Section, Eyebrow, Prose } from "../ui";
 
 const About = () => {
   return (
@@ -7,24 +7,19 @@ const About = () => {
       <Eyebrow>About</Eyebrow>
       <Prose>
         <p>
-          I have been taking apart electronics and writing questionable C++ on
-          Arduino boards since I was a kid, long before I knew what real
-          programming was. Trading came in high school, where I blew up a few
-          accounts and learned fast. Then I read the Bitcoin whitepaper and it
-          clicked: peer-to-peer systems, real decentralisation,{" "}
-          <Mark>cryptographic truth</Mark>. That idea has not left my head since.
+          I took apart electronics as a kid. Wrote questionable C++ on Arduino
+          boards. Traded in high school, blew up a few accounts, learned fast.
         </p>
         <p>
-          I have built in Web3 ever since, from DeFi bots that rotate portfolios
-          across exchanges to smart contracts that handle the edge cases most
-          people never think about. I care about systems that are correct under
-          pressure, not just demos that look good on a slide.
+          Then I read the Bitcoin whitepaper. It clicked. Peer-to-peer systems.
+          Real decentralisation. Cryptographic truth. It has not left my head
+          since.
         </p>
         <p>
-          I do not just want to ship apps. I want to build things that live
-          on-chain, hold up over time, and make people realise something was not
-          possible before.
+          I have built in Web3 since then. DeFi bots. Smart contracts. Systems
+          that hold up under pressure, not demos that look good on a slide.
         </p>
+        <p>Build things that live on-chain. Make them last.</p>
       </Prose>
     </Section>
   );
