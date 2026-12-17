@@ -69,11 +69,17 @@ const Now = () => {
             <Meta>Sep 2026 — Present</Meta>
           </Head>
           <Body>
-            I <Mark>lead technology at NaXum</Mark> — product, platform, AI,
-            and BlessUP. I joined in Feb 2026 to lead blockchain. Then I led
-            AI adoption across the company.
+            I <Mark>lead technology at NaXum</Mark>. The main job: bring AI
+            into how the company works. Also product, platform, and BlessUP.
+            I joined in Feb 2026 to lead blockchain.
           </Body>
           <Bullets>
+            <li>
+              Wrote the AI playbook. Onboarded frontend, mobile, backend, and QA.
+            </li>
+            <li>
+              Automated most HR workflows. Sales automation is in progress.
+            </li>
             <li>
               Shipped ACT.X — upgradeable ERC-20, daily Merkle-anchored rewards, on-chain fees.
             </li>
@@ -82,9 +88,6 @@ const Now = () => {
             </li>
             <li>
               Own contracts end to end: audit, deployment, governance, whitepaper.
-            </li>
-            <li>
-              Wrote the AI playbook. Onboarded frontend, mobile, backend, and QA.
             </li>
           </Bullets>
         </Role>

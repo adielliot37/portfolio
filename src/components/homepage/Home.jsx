@@ -63,6 +63,25 @@ const Intro = styled.p`
   max-width: 34rem;
 `;
 
+const Contents = styled.div`
+  margin-top: 1.5rem;
+  border: 1px solid #000;
+  padding: 0.9rem 1.1rem;
+
+  p {
+    font-family: var(--serif);
+    font-weight: bold;
+    font-size: 1.05rem;
+    margin-bottom: 0.4rem;
+  }
+
+  ol {
+    margin-left: 1.4rem;
+    font-size: 0.92rem;
+    line-height: 1.9;
+  }
+`;
+
 const Footer = styled.footer`
   padding-top: 1.5rem;
   border-top: 1px solid #000;
@@ -76,11 +95,12 @@ const Footer = styled.footer`
 
 const Home = () => {
   return (
-    <Page>
+    <Page id="top">
       <Nav>
         <NavName>Aditya Chaplot</NavName>
         <NavLinks>
           <a href="#now">Now</a>
+          <a href="#about">About</a>
           <a href="#work">Work</a>
           <a href="#writing">Writing</a>
           <a href="#experience">Experience</a>
@@ -93,9 +113,22 @@ const Home = () => {
         <Name>Aditya Chaplot</Name>
         <Role>Chief Technology Officer, NaXum</Role>
         <Intro>
-          I lead technology at NaXum. Before this, I built smart contracts
-          and backends in Web3. On the side, I build Yieldo.
+          I lead technology at NaXum. Main work right now: bringing AI into
+          how the company runs. Before this, smart contracts and backends in
+          Web3. On the side, I build Yieldo.
         </Intro>
+        <Contents>
+          <p>Contents</p>
+          <ol>
+            <li><a href="#now">Now</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#work">Selected Work</a></li>
+            <li><a href="#writing">Writing</a></li>
+            <li><a href="#experience">Past Experience</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ol>
+        </Contents>
       </Hero>
 
       <Now />
@@ -107,7 +140,7 @@ const Home = () => {
       <Contact />
 
       <Footer>
-        <span>© 2026 Aditya Chaplot</span>
+        <span>© 2026 Aditya Chaplot · <a href="#top">Back to top</a></span>
         <Link to="/ink">3301</Link>
       </Footer>
     </Page>

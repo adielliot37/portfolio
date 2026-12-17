@@ -5,18 +5,21 @@
   --line: #000000;
   --invert-bg: #000000;
   --invert-fg: #ffffff;
-  --serif: Georgia, "Times New Roman", Times, serif;
-  --sans: Georgia, "Times New Roman", Times, serif;
+  /* Old web fonts only. No downloads. */
+  --serif: "Times New Roman", Times, Georgia, serif;
+  --sans: Verdana, Geneva, Tahoma, sans-serif;
   --measure: 38rem;
 }
 * { margin: 0; padding: 0; box-sizing: border-box; }
 body {
   background: var(--bg);
   color: var(--ink);
-  font-family: var(--serif);
-  font-size: 17px;
-  line-height: 1.55;
+  font-family: var(--sans);
+  font-size: 15px;
+  line-height: 1.65;
+  counter-reset: section;
 }
+h1, h2, h3 { font-family: var(--serif); }
 ::selection { background: #000; color: #fff; }
 a { color: inherit; text-decoration: underline; }
 a:visited { color: inherit; }
