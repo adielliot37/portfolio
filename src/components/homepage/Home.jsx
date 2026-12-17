@@ -113,12 +113,12 @@ const Home = () => {
 
       <Hero>
         <Name>Aditya Chaplot</Name>
-        <Role>Blockchain engineer</Role>
+        <Role>Chief Technology Officer, NaXum</Role>
         <Intro>
           I build systems that live on-chain — smart contracts, backends, and
-          the infrastructure around them. Currently leading the blockchain
-          division at NaXum, and building Yieldo, a yield-distribution platform,
-          on the side.
+          the infrastructure around them. Currently leading technology at
+          NaXum, and building Yieldo, a yield-distribution platform, on the
+          side.
         </Intro>
       </Hero>
 

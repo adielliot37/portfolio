@@ -65,15 +65,15 @@ const Now = () => {
         <Role>
           <Head>
             <Title>
-              Lead Blockchain Engineer <span>· NaXum — BlessUP</span>
+              Chief Technology Officer <span>· NaXum</span>
             </Title>
-            <Meta>Feb 2026 — Present</Meta>
+            <Meta>Sep 2026 — Present</Meta>
           </Head>
           <Body>
-            I <Mark>lead the blockchain division</Mark> building the BlessUP
-            Network, a Web3 social ecosystem on Base. I own the token and
-            contract layer end to end — from tokenomics through audit,
-            deployment, and governance — and I led{" "}
+            I <Mark>lead technology at NaXum</Mark> — product, platform, and
+            AI — including BlessUP, a Web3 social ecosystem on Base. I joined
+            in Feb 2026 to lead the blockchain division, owning the token and
+            contract layer end to end, and I led{" "}
             <Mark>company-wide adoption of AI-assisted development</Mark>.
           </Body>
           <Bullets>

@@ -4,6 +4,12 @@ import { Section, Eyebrow, Meta, TextLink } from "../components/ui";
 
 const roles = [
   {
+    title: "Lead Blockchain Engineer",
+    org: "NaXum — BlessUP",
+    dates: "Feb 2026 — Sep 2026",
+    note: "Led the blockchain division building the BlessUP Network on Base — tokenomics, contracts, audit, deployment, and governance — before moving into the CTO role.",
+  },
+  {
     title: "Lead Blockchain & Backend Developer",
     org: "Mercle",
     link: "https://mercle.ai/",
